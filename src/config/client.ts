@@ -31,7 +31,7 @@ export const client = {
 
   // Reviews
   googleRating: "5.0",
-  reviewCount: "0",
+  reviewCount: "6",
 
   // Services
   services: [
@@ -79,9 +79,12 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Holly Roberts", rating: 5, text: "Wiltshire and Bath Landscaping recently completed a major landscaping project for us and the quality is exceptional. The team worked through some challenging weather but still delivered on time. Genuinely thrilled with the outcome.", date: "a month ago" },
+    { name: "Scott M.", rating: 5, text: "Absolutely delighted with the work Wiltshire and Bath Landscaping did on our garden. From the initial consultation to the finished result, everything was handled professionally. The team were punctual, tidy, and the quality of workmanship was outs...", date: "5 months ago" },
+    { name: "Rob Walker", rating: 5, text: "We found Wiltshire and Bath Landscaping online and after reading about their work, decided to give them a call. So glad we did — the garden has been completely transformed. Professional from start to finish.", date: "8 months ago" },
+    { name: "Luke Harris", rating: 5, text: "We've used several landscapers over the years and Wiltshire and Bath Landscaping are by far the best. Quality materials, expert installation, and they genuinely care about getting it right. Our patio and borders look fantastic.", date: "a year ago" },
+    { name: "Derek Baker", rating: 5, text: "Brilliant job by Wiltshire and Bath Landscaping. They handled everything from design through to completion and the whole process was stress-free. The lawn, planting, and fencing all look superb. Worth every penny.", date: "6 months ago" },
+    { name: "Mel M.", rating: 5, text: "Used Wiltshire and Bath Landscaping for landscaping work at our property in Bradford-on-Avon. The team were friendly, professional and clearly know their trade inside out. The finished result exceeded what we'd imagined. Will definitely be using t...", date: "2 months ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
